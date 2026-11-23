@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PainWorks｜動画で紹介したもの</title>
+<meta name="description" content="PainWorks の TikTok・YouTube ショートで紹介した商品の一覧です。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23111%27/%3E%3Cpath d=%27M9 16h14M17 10l6 6-6 6%27 stroke=%27%23fff%27 stroke-width=%273%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<style>
+  :root { --ink:#16181d; --sub:#4f5562; --line:#e2e5eb; --bg:#f3f4f7; --card:#ffffff; --accent:#c8362b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif; line-height:1.7; -webkit-text-size-adjust:100%; }
+  .pr-note { background:#fff; color:var(--sub); font-size:12px; text-align:center; padding:8px 16px; border-bottom:1px solid var(--line); }
+  .wrap { max-width:1120px; margin:0 auto; padding:40px 16px 56px; }
+  header { text-align:center; margin-bottom:28px; }
+  header h1 { font-size:28px; font-weight:900; letter-spacing:.04em; }
+  header p { font-size:15px; color:var(--sub); margin-top:4px; }
+  .bar { display:flex; align-items:baseline; justify-content:space-between; gap:4px 12px; flex-wrap:wrap; margin:0 4px 14px; }
+  .bar h2 { font-size:15px; font-weight:700; color:var(--sub); letter-spacing:.06em; }
+  .bar p { font-size:12px; color:var(--sub); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap:24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  .card img { display:block; width:100%; height:auto; aspect-ratio:800/543; object-fit:cover; background:#fff; border-bottom:1px solid var(--line); }
+  .card .body { padding:18px 20px 20px; display:flex; flex-direction:column; gap:10px; flex-grow:1; }
+  .card .tag { align-self:flex-start; font-size:11px; font-weight:700; color:#fff; background:var(--accent); border-radius:999px; padding:3px 10px; }
+  .card h3 { font-size:19px; line-height:1.45; }
+  .card .desc { font-size:14px; color:var(--sub); flex-grow:1; }
+  .card .links { display:flex; flex-direction:column; gap:8px; margin-top:6px; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:6px; min-height:48px; border-radius:999px; font-size:15px; font-weight:700; text-decoration:none; transition:transform .15s, box-shadow .15s; }
+  .btn svg { width:16px; height:16px; flex:none; }
+  .btn:hover { transform:translateY(-1px); box-shadow:0 4px 12px rgba(20,24,32,.12); }
+  .btn:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .btn-lp { background:var(--ink); color:#fff; }
+  .btn-shop { background:#fff; color:var(--accent); border:2px solid var(--accent); }
+  footer { border-top:1px solid var(--line); margin-top:32px; padding-top:20px; font-size:12px; color:var(--sub); line-height:1.8; }
+  footer p + p { margin-top:6px; }
+  @media (prefers-reduced-motion: reduce) { .btn { transition:none; } }
+</style>
+</head>
+<body>
+
+<!-- アフィリエイトの紹介を含むので、PR表記をページの一番上に文字で置く -->
+<p class="pr-note">PR：リンク先にアフィリエイト広告を含みます</p>
+
+<div class="wrap">
+  <header>
+    <h1>PainWorks</h1>
+    <p>動画で紹介したものを、ここにまとめています。</p>
+  </header>
+
+  <div class="bar">
+    <h2>紹介中のもの（新しい順）</h2>
+    <p>紹介ページ＝PainWorksが作った解説 ／ Brain＝販売元の商品ページ</p>
+  </div>
+
+  <div class="grid">
+    <!--
+      ▼ 商品を足すときは、この <article class="card"> … </article> をまるごと1つ複製して、一番上に置く（新しい順）。
+        - img: images/ に 800px 幅の画像を置く（部数・価格など、変わる数字が写っていないもの）
+        - h3: 動画の中で呼んでいる名前と同じにする
+        - 1つめのリンク（btn-lp）: 紹介ページ（自分のLP）のURL。末尾に ?utm_source=tiktok&utm_medium=linkhub を付ける
+        - 2つめのリンク（btn-shop）: アフィリエイトリンク。rel="sponsored noopener" を必ず付ける。
+          販売元がBrain以外なら、ボタンの文字と上の注記（.bar p・footer）も直す
+        - 「動画で紹介中」のタグは、いちばん新しい1件だけに付ける
+    -->
+    <article class="card">
+      <img src="images/lp-kyokasho.webp" width="800" height="543" alt="AIでつくるLPの教科書（LP Comp）の紹介ページのイメージ">
+      <div class="body">
+        <span class="tag">動画で紹介中</span>
+        <h3>AIでつくるLPの教科書（LP Comp）</h3>
+        <p class="desc">デザイナーの判断基準（約20万字）をAIが読んでから、LPを作る教材。Claude Code・Codexで使えます。</p>
+        <div class="links">
+          <a class="btn btn-lp" href="https://lpcomp-ureru-lp.netlify.app/?utm_source=tiktok&amp;utm_medium=linkhub" target="_blank" rel="noopener">紹介ページを見る
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-shop" href="https://brmk.io/OtEp8o" target="_blank" rel="sponsored noopener">Brainの商品ページへ
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <p>「紹介ページ」は PainWorks が作った解説ページ、「Brainの商品ページ」は販売元のページ（アフィリエイトリンク）です。紹介者は商品の作者・販売者ではありません。</p>
+    <p>価格・特典・販売状況は変わることがあります。最新の内容は、販売元の商品ページでご確認ください。</p>
+  </footer>
+</div>
+
+</body>
+</html>
