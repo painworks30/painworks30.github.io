@@ -1,4 +1,26 @@
 User-agent: *
 Allow: /
 
+# 検索エンジンのAI回答（AI Overviews・Bing Copilot 等）や、AI検索のクロールも許可する
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://painworks30.github.io/sitemap.xml
