@@ -6,7 +6,7 @@
 
 ## 紹介中のもの（新しい順）
 
-- [AIでつくるLPの教科書（LP Comp）の紹介ページ](https://lpcomp-ureru-lp.netlify.app/): デザイナーの判断基準（約20万字）をAIが読んでからLPを作る教材の解説ページ。Claude Code・Codexで使えます。
+- [AIでつくるLPの教科書（LP Comp）の紹介ページ](https://lpcomp-ureru-lp-pw.netlify.app/): デザイナーの判断基準（約20万字）をAIが読んでからLPを作る教材の解説ページ。Claude Code・Codexで使えます。
 - [AIでつくるLPの教科書（LP Comp）のBrain商品ページ（アフィリエイトリンク）](https://brmk.io/OtEp8o): 販売元の商品ページ。価格・特典・販売状況は、このページで最新の内容を確認してください。
 
 ## このサイトの読み方
