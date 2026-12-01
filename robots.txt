@@ -23,4 +23,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://painworks30.github.io/sitemap.xml
+Sitemap: https://pain-works.com/contents/sitemap.xml
