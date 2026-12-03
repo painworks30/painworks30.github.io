@@ -182,7 +182,11 @@
   .pr-note { background:#fff; color:var(--sub); font-size:12px; text-align:center; padding:8px 16px; border-bottom:1px solid var(--line); }
   .wrap { max-width:1120px; margin:0 auto; padding:40px 16px 56px; }
   header { text-align:center; margin-bottom:28px; }
-  header h1 { font-size:28px; font-weight:900; letter-spacing:.04em; }
+  .brand { display:flex; align-items:center; justify-content:center; gap:16px; }
+  .brand img { width:84px; height:84px; border-radius:20px; flex:none; }
+  header h1 { font-size:48px; line-height:1.1; font-weight:900; letter-spacing:.04em; }
+  header .brand + p { margin-top:10px; }
+  @media (max-width:480px) { .brand img { width:64px; height:64px; border-radius:16px; } header h1 { font-size:38px; } }
   header p { font-size:15px; color:var(--sub); margin-top:4px; }
   .bar { display:flex; align-items:baseline; justify-content:space-between; gap:4px 12px; flex-wrap:wrap; margin:0 4px 14px; }
   .bar h2 { font-size:15px; font-weight:700; color:var(--sub); letter-spacing:.06em; }
@@ -239,7 +243,10 @@ document.addEventListener('click', function (e) {
 
 <div class="wrap">
   <header>
-    <h1>PainWorks</h1>
+    <div class="brand">
+      <img src="images/painworks-rocket.webp" width="120" height="120" alt="" fetchpriority="high" decoding="async">
+      <h1>PainWorks</h1>
+    </div>
     <p>動画で紹介したものを、ここにまとめています。</p>
     <p class="updated">最終更新：<time datetime="2026-12-03">2026年12月3日</time></p>
   </header>
