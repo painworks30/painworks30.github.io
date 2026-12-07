@@ -205,6 +205,8 @@
   .bar p { font-size:12px; color:var(--sub); }
   .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap:24px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  .card .vt { margin:0; padding:12px 16px; font-size:14px; font-weight:700; line-height:1.5; background:#fff; color:#111; border-bottom:1px solid var(--line); }
+  .card .vt span { color:var(--accent); margin-right:2px; }
   .card img { display:block; width:100%; height:auto; aspect-ratio:800/543; object-fit:cover; background:#fff; border-bottom:1px solid var(--line); }
   .card .body { padding:18px 20px 20px; display:flex; flex-direction:column; gap:10px; flex-grow:1; }
   .card .tag { align-self:flex-start; font-size:11px; font-weight:700; color:#fff; background:var(--accent); border-radius:999px; padding:3px 10px; }
@@ -285,6 +287,7 @@ document.addEventListener('click', function (e) {
           （JSON-LD の FAQ と、画面の「よくある質問」は、文面を必ず一致させる）
     -->
     <article class="card">
+      <p class="vt"><span aria-hidden="true">▶</span> 動画：AIへの指示、まだ細かく書いていますか？</p>
       <img src="images/lp-miracle.webp" width="800" height="890" style="aspect-ratio:800/890" fetchpriority="high" decoding="async" alt="奇跡インタビューの紹介ページのイメージ">
       <div class="body">
         <h3>奇跡インタビュー（AIプロンプト完全パッケージ）</h3>
@@ -300,6 +303,7 @@ document.addEventListener('click', function (e) {
       </div>
     </article>
     <article class="card">
+      <p class="vt"><span aria-hidden="true">▶</span> 動画：読んだのに、また会議で迷ってしまうのはなぜ？</p>
       <img src="images/lp-shikonokata.webp" width="800" height="890" style="aspect-ratio:800/890" loading="lazy" decoding="async" alt="決められないをやめる思考の型（文章版・マンガ版）の紹介ページのイメージ">
       <div class="body">
         <h3>決められないをやめる思考の型（文章版・マンガ版）</h3>
@@ -318,6 +322,7 @@ document.addEventListener('click', function (e) {
       </div>
     </article>
     <article class="card">
+      <p class="vt"><span aria-hidden="true">▶</span> 動画：AIでLPを作ったのに、なぜ「どこかで見た」仕上がりになるのか。</p>
       <img src="images/lp-kyokasho.webp" width="800" height="890" style="aspect-ratio:800/890" loading="lazy" decoding="async" alt="AIでつくるLPの教科書（LP Comp）の紹介ページのイメージ">
       <div class="body">
         <span class="tag">動画で紹介中</span>
@@ -334,6 +339,7 @@ document.addEventListener('click', function (e) {
       </div>
     </article>
     <article class="card">
+      <p class="vt"><span aria-hidden="true">▶</span> 動画：「この書体はやめて」前にも言ったのに、次のLPでまた出てくる。</p>
       <img src="images/lp-akaji.webp" width="800" height="890" style="aspect-ratio:800/890" loading="lazy" decoding="async" alt="AIでつくるLPの教科書（LP Comp）の紹介ページのイメージ（赤字を覚える編）">
       <div class="body">
         <h3>AIでつくるLPの教科書（LP Comp）：その赤字を、AIが覚える</h3>
@@ -364,6 +370,7 @@ document.addEventListener('click', function (e) {
       </div>
     </article>
     <article class="card">
+      <p class="vt"><span aria-hidden="true">▶</span> 動画：同じAIを使っているのに、なぜあの人のLPだけ「プロ」に見えるのか。</p>
       <img src="images/lp-designer.webp" width="800" height="543" loading="lazy" decoding="async" alt="AIでつくるLPの教科書（デザイナー向け）の紹介ページのイメージ">
       <div class="body">
         <h3>AIでつくるLPの教科書：Webデザイナー・制作業者向け</h3>
